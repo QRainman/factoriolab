@@ -1,0 +1,23 @@
+{
+  "belt": "droneRailT2",
+  "machineRank": [
+    "oreExcavator",
+	  "heliumExtractor",
+    "sulfurExtractor"
+  ],
+  "moduleRank": [
+    "purity-2"
+  ],
+  "presets": [
+    {
+      "id": 0,
+      "label": "options.preset.minimum",
+      "belt": "droneRailT1"
+    },
+    {
+      "id": 1,
+      "label": "options.preset.upgraded",
+      "belt": "droneRailT2"
+    }
+  ]
+}

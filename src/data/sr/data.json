@@ -1,0 +1,4085 @@
+{
+    "version": {
+        "SR": "0.1.1.112941-5"
+    },
+    "categories": [
+        {
+            "id": "ores",
+            "name": "Ores",
+            "icon": "coalOre"
+        },
+        {
+            "id": "itemPrinter",
+            "name": "Basic Item Printer",
+            "icon": "itemPrinter"
+        },
+        {
+            "id": "smelter",
+            "name": "Smelter",
+            "icon": "smelter"
+        },
+        {
+            "id": "fabricator",
+            "name": "Fabricator",
+            "icon": "fabricator"
+        },
+        {
+            "id": "furnace",
+            "name": "Furnace",
+            "icon": "furnace"
+        },
+        {
+            "id": "megaPress",
+            "name": "Mega Press",
+            "icon": "megaPress"
+        },
+        {
+            "id": "refinery",
+            "name": "Refinery",
+            "icon": "refinery"
+        },
+        {
+            "id": "compounder",
+            "name": "Compounder",
+            "icon": "compounder"
+        },
+        {
+            "id": "assembler",
+            "name": "Assembler",
+            "icon": "assembler"
+        },
+        {
+            "id": "buildings",
+            "name": "Buildings",
+            "icon": "assembler"
+        }
+    ],
+    "icons": [
+        {
+            "id": "zipline",
+            "position": "-0px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "wolframWire",
+            "position": "-64px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "wolframPowder",
+            "position": "-128px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "wolframPlateBlueprint",
+            "position": "-192px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "wolframPlate",
+            "position": "-256px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "wolframOre",
+            "position": "-320px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "wolframBar",
+            "position": "-384px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "windTurbine-1",
+            "position": "-448px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "wall",
+            "position": "-512px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "walkway",
+            "position": "-576px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "valveBlueprint",
+            "position": "-640px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "valve",
+            "position": "-704px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "universalStorage",
+            "position": "-768px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "universalSpaceSoil",
+            "position": "-832px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "uberWolframBlueprint",
+            "position": "-896px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "uberWolfram",
+            "position": "-960px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "uberTitaniumBlueprint",
+            "position": "-1024px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "uberTitanium",
+            "position": "-1088px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "uberOil",
+            "position": "-1152px -0px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "uberfilamentBlueprint",
+            "position": "-0px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "uberfilament",
+            "position": "-64px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "defenseTower",
+            "position": "-128px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "defenseTurret",
+            "position": "-192px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "turbineBlueprint",
+            "position": "-256px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "turbine",
+            "position": "-320px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "tubeBlueprint",
+            "position": "-384px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "tube",
+            "position": "-448px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "trackingDevice",
+            "position": "-512px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "titaniumSheet",
+            "position": "-576px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "titaniumRod",
+            "position": "-640px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "titaniumOre",
+            "position": "-704px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "titaniumHousingBlueprint",
+            "position": "-768px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "titaniumHousing",
+            "position": "-832px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "titaniumBeam",
+            "position": "-896px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "titaniumBar",
+            "position": "-960px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "termoResPlasm",
+            "position": "-1024px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "teleporter",
+            "position": "-1088px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "table",
+            "position": "-1152px -64px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "syringeBlueprint",
+            "position": "-0px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "applicator",
+            "position": "-64px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "compounder",
+            "position": "-128px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "syntheticResin",
+            "position": "-192px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "syntheticProtein",
+            "position": "-256px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "syntheticFertilizer",
+            "position": "-320px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "supporterSurvivalPackage",
+            "position": "-384px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "supporterDataItem",
+            "position": "-448px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "supermagnetBlueprint",
+            "position": "-512px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "supermagnet",
+            "position": "-576px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "superconductorBlueprint",
+            "position": "-640px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "superconductor",
+            "position": "-704px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "sulfurOre",
+            "position": "-768px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "sulfuricAcid",
+            "position": "-832px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "sulheart",
+            "position": "-896px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "sulbon",
+            "position": "-960px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "suitWorkshop",
+            "position": "-1024px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "substanceFHS-135-493Blueprint",
+            "position": "-1088px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "substanceFHS-135-493",
+            "position": "-1152px -128px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "storageDepot",
+            "position": "-0px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "storageDepot-2",
+            "position": "-64px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "statorBlueprint",
+            "position": "-128px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "stator",
+            "position": "-192px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "starTears",
+            "position": "-256px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "starBites",
+            "position": "-320px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "standardAmmo",
+            "position": "-384px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "windTurbine-2",
+            "position": "-448px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "modular_ConnectingPlatform_Triangular",
+            "position": "-512px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pistolAmmo",
+            "position": "-576px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "solarGenerator-2",
+            "position": "-640px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "solarGenerator-1",
+            "position": "-704px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "smelter",
+            "position": "-768px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "silicaSandBlueprint",
+            "position": "-832px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "syntheticSilicon",
+            "position": "-896px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "shotgunAmmo",
+            "position": "-960px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "serpentSticks",
+            "position": "-1024px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "serpentRoot",
+            "position": "-1088px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "self-sustainedHabitat",
+            "position": "-1152px -192px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "scannerBlueprint",
+            "position": "-0px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "scanner",
+            "position": "-64px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "scafoldingBlueprint",
+            "position": "-128px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "scafolding",
+            "position": "-192px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "satelliteBodyBlueprint",
+            "position": "-256px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "satelliteBody",
+            "position": "-320px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "satelliteAssembly",
+            "position": "-384px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "sandstone_Ore",
+            "position": "-448px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "sandstone_Block",
+            "position": "-512px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rTSCGenerator",
+            "position": "-576px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rTSCBlueprint",
+            "position": "-640px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rTSC",
+            "position": "-704px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "roundabout",
+            "position": "-768px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rotorBlueprint",
+            "position": "-832px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rotor",
+            "position": "-896px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rocketFuel",
+            "position": "-960px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rocketEngine",
+            "position": "-1024px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rNAStabilizerBlueprint",
+            "position": "-1088px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "rNAStabilizer",
+            "position": "-1152px -256px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "storageDepot-1",
+            "position": "-0px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "resonatorBlueprint",
+            "position": "-64px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "resonator",
+            "position": "-128px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "researchTerminal",
+            "position": "-192px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "researchLab",
+            "position": "-256px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "reinforcedHousingBlueprint",
+            "position": "-320px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "reinforcedHousing",
+            "position": "-384px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "reinforcedFrameBlueprint",
+            "position": "-448px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "reinforcedFrame",
+            "position": "-512px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "regenCapsules",
+            "position": "-576px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "refinery",
+            "position": "-640px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "refinedOil",
+            "position": "-704px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "recycler",
+            "position": "-768px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "recipeTable",
+            "position": "-832px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "quartzOre",
+            "position": "-896px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "quantumTranqualizerBlueprint",
+            "position": "-960px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "quantumTranqualizer",
+            "position": "-1024px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pyrite",
+            "position": "-1088px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "purplant",
+            "position": "-1152px -320px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "purfins",
+            "position": "-0px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pumpBlueprint",
+            "position": "-64px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pump",
+            "position": "-128px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pseudorubberInsulator",
+            "position": "-192px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "propulsionStage",
+            "position": "-256px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "prismHerb",
+            "position": "-320px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "prickler",
+            "position": "-384px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pressurizedHelium",
+            "position": "-448px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pressureTankBlueprint",
+            "position": "-512px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pressureTank",
+            "position": "-576px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "powerCellStarterBlueprint",
+            "position": "-640px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "powerCellElectronicsBlueprint",
+            "position": "-704px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "powerCellCoreBlueprint",
+            "position": "-768px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "powerCellControlsBlueprint",
+            "position": "-832px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "powerCellCasingBlueprint",
+            "position": "-896px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "powerCell",
+            "position": "-960px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "polisnack",
+            "position": "-1024px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "polifruit",
+            "position": "-1088px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "plasticDust",
+            "position": "-1152px -384px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "plasmaOxygenConverter",
+            "position": "-0px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "plasmaGeneratorBlueprint",
+            "position": "-64px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "plasmaGenerator",
+            "position": "-128px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "plantGrower",
+            "position": "-192px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "pedestal",
+            "position": "-256px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "payloadStage",
+            "position": "-320px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "panzerhundMeat",
+            "position": "-384px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "panaceum",
+            "position": "-448px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "cargoDispatcher",
+            "position": "-512px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "cargoReceiver",
+            "position": "-576px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "oxallop",
+            "position": "-640px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "organProducer",
+            "position": "-704px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "organicCompoundBlueprint",
+            "position": "-768px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "organicCompound",
+            "position": "-832px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "onboardInstrumentsBlueprint",
+            "position": "-896px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "onboardInstruments",
+            "position": "-960px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nutriStimShards",
+            "position": "-1024px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nutriGel",
+            "position": "-1088px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nutrifluid",
+            "position": "-1152px -448px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nutrichew",
+            "position": "-0px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nutriBlockCapsules",
+            "position": "-64px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nutribar",
+            "position": "-128px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nozzleBlueprint",
+            "position": "-192px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nozzle",
+            "position": "-256px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "noItem_White",
+            "position": "-320px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "neutrinoMissile",
+            "position": "-384px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "neutrinoBomb",
+            "position": "-448px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nanosyringeBlueprint",
+            "position": "-512px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nanosyringe",
+            "position": "-576px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nanofibreBlueprint",
+            "position": "-640px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "nanofibre",
+            "position": "-704px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "molecularScalpel",
+            "position": "-768px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "modularStairs",
+            "position": "-832px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "modular_StairsFlat",
+            "position": "-896px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "missileHousingBlueprint",
+            "position": "-960px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "missileHousing",
+            "position": "-1024px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "militaryAssembler",
+            "position": "-1088px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "microSatellite",
+            "position": "-1152px -512px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "meteorCore",
+            "position": "-0px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "oreExcavator",
+            "position": "-64px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "massCollector_Tier0",
+            "position": "-128px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "marsHabitatBase",
+            "position": "-192px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "mapTerminal",
+            "position": "-256px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "mainEngineCentralCore",
+            "position": "-320px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "magicOilOre",
+            "position": "-384px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "liquidHelium",
+            "position": "-448px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "liquidExtractor",
+            "position": "-512px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lensBlueprint",
+            "position": "-576px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lens",
+            "position": "-640px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemSurvival_L3",
+            "position": "-704px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemSurvival_L2",
+            "position": "-768px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemSurvival_L1",
+            "position": "-832px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemMovement_L3",
+            "position": "-896px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemMovement_L2",
+            "position": "-960px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemMovement_L1",
+            "position": "-1024px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemCombat_SP",
+            "position": "-1088px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemCombat_L3",
+            "position": "-1152px -576px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemCombat_L2",
+            "position": "-0px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "lemCombat_L1",
+            "position": "-64px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "laserEmitterBlueprint",
+            "position": "-128px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "laserEmitter",
+            "position": "-192px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "laserDrill",
+            "position": "-256px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "itemPrinter",
+            "position": "-320px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "ionThrusters",
+            "position": "-384px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "ionStabilizerBlueprint",
+            "position": "-448px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "ionStabilizer",
+            "position": "-512px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "ionInjectorBlueprint",
+            "position": "-576px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "ionInjector",
+            "position": "-640px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "ionBomb",
+            "position": "-704px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "intermediateBuildingMaterial",
+            "position": "-768px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "interiorPowerGenerator",
+            "position": "-832px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "infectionResPlasm",
+            "position": "-896px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "impellerBlueprint",
+            "position": "-960px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "impeller",
+            "position": "-1024px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "hydrolite",
+            "position": "-1088px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "hydrobulb",
+            "position": "-1152px -640px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "heliumOre",
+            "position": "-0px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "heavyAmmo",
+            "position": "-64px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "heatShieldBlueprint",
+            "position": "-128px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "heatShield",
+            "position": "-192px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "heatResistantSheetBlueprint",
+            "position": "-256px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "heatResistantSheet",
+            "position": "-320px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "healthShards",
+            "position": "-384px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "hardeningAgentBlueprint",
+            "position": "-448px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "hardeningAgent",
+            "position": "-512px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "megaPress",
+            "position": "-576px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "habitatSmall",
+            "position": "-640px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "habitatBig",
+            "position": "-704px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "gyroscopeBlueprint",
+            "position": "-768px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "gyroscope",
+            "position": "-832px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "grubbler",
+            "position": "-896px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "griffithsCorpWhite",
+            "position": "-960px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "grenade",
+            "position": "-1024px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "gold_Ore",
+            "position": "-1088px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "goethitePowder",
+            "position": "-1152px -704px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "goethiteOre",
+            "position": "-0px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "goethiteLatticeBlueprint",
+            "position": "-64px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "goethiteLattice",
+            "position": "-128px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "goethiteIngot",
+            "position": "-192px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "glowcap",
+            "position": "-256px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "glassBlueprint",
+            "position": "-320px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "glass",
+            "position": "-384px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "genomeAlternator",
+            "position": "-448px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "generatorBlueprint",
+            "position": "-512px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "generator",
+            "position": "-576px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "heliumExtractor",
+            "position": "-640px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "furnace",
+            "position": "-704px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "forge",
+            "position": "-768px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "foodProcessor",
+            "position": "-832px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "fireWaveOre",
+            "position": "-896px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "figler",
+            "position": "-960px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "factory",
+            "position": "-1024px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "orbitalCargoLauncher",
+            "position": "-1088px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "explosiveBlueprint",
+            "position": "-1152px -768px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "chemicals",
+            "position": "-0px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "epoxyBlueprint",
+            "position": "-64px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "epoxy",
+            "position": "-128px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "energyStimShards",
+            "position": "-192px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "energyBoostChew",
+            "position": "-256px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "energyBoostCapsules",
+            "position": "-320px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "enemiesDrop_Ranged_Tier2",
+            "position": "-384px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "enemiesDrop_Ranged_Tier1",
+            "position": "-448px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "enemiesDrop_Melee_Tier3",
+            "position": "-512px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "enemiesDrop_Melee_Tier1",
+            "position": "-576px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "enemiesDrop_Exploder_Tier1",
+            "position": "-640px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "electronicsBlueprint",
+            "position": "-704px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "electronics",
+            "position": "-768px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "electromagneticCoilBlueprint",
+            "position": "-832px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "electromagneticCoil",
+            "position": "-896px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "electromagnetBlueprint",
+            "position": "-960px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "electromagnet",
+            "position": "-1024px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneStation",
+            "position": "-1088px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneRailT5",
+            "position": "-1152px -832px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneRailT4",
+            "position": "-0px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneRailT3",
+            "position": "-64px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneRailT2",
+            "position": "-128px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneRailT1",
+            "position": "-192px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneRailSupport",
+            "position": "-256px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneMerger5To1",
+            "position": "-320px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneMerger3To1",
+            "position": "-384px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneLane_5",
+            "position": "-448px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneLane_3",
+            "position": "-512px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "droneJunction_4",
+            "position": "-576px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "drainResPlasm",
+            "position": "-640px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dome",
+            "position": "-704px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "deliveryStorage",
+            "position": "-768px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "decoy",
+            "position": "-832px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "decorator",
+            "position": "-896px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Tablet_A",
+            "position": "-960px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Pendrive",
+            "position": "-1024px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_LabolatoryVial",
+            "position": "-1088px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_LabContainer_C",
+            "position": "-1152px -896px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_LabContainer_B",
+            "position": "-0px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_LabContainer_A",
+            "position": "-64px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_ElectronicsSphere_A",
+            "position": "-128px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_ElectronicsModule_A",
+            "position": "-192px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Electronics_K",
+            "position": "-256px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Electronics_I",
+            "position": "-320px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Electronics_H",
+            "position": "-384px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Electronics_D",
+            "position": "-448px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Electronics_C",
+            "position": "-512px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Electronics_B",
+            "position": "-576px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Electronics_A",
+            "position": "-640px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Core_E",
+            "position": "-704px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Core_D",
+            "position": "-768px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Core_C",
+            "position": "-832px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Core_A",
+            "position": "-896px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Case_B",
+            "position": "-960px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "dataItem_Case_A",
+            "position": "-1024px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "cyclotroneBlueprint",
+            "position": "-1088px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "cyclotrone",
+            "position": "-1152px -960px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "fabricator",
+            "position": "-0px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "crabMeat",
+            "position": "-64px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "corrosionResPlasm",
+            "position": "-128px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "copperOre",
+            "position": "-192px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "copperBar",
+            "position": "-256px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "coolerPassive",
+            "position": "-320px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "coolerActive",
+            "position": "-384px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "converter",
+            "position": "-448px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "controlSystemsBlueprint",
+            "position": "-512px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "controlSystems",
+            "position": "-576px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "containmentVesselBlueprint",
+            "position": "-640px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "containmentVessel",
+            "position": "-704px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "connectingPlatform",
+            "position": "-768px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "condenserBlueprint",
+            "position": "-832px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "condenser",
+            "position": "-896px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "coilBlueprint",
+            "position": "-960px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "inductor",
+            "position": "-1024px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "coalOre",
+            "position": "-1088px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "cloningBed",
+            "position": "-1152px -1024px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "clearCapsules",
+            "position": "-0px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "chair",
+            "position": "-64px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "ceramics",
+            "position": "-128px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "carbonSonarBlueprint",
+            "position": "-192px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "carbonSonar",
+            "position": "-256px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "calorieStimShards",
+            "position": "-320px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "caloriegel",
+            "position": "-384px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "calorieFluid",
+            "position": "-448px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "caloriechew",
+            "position": "-512px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "calorieBlockCapsules",
+            "position": "-576px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "caloriebar",
+            "position": "-640px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "calciumPowder",
+            "position": "-704px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "calciumOre",
+            "position": "-768px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "calciumBlock",
+            "position": "-832px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "calciteSheets",
+            "position": "-896px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "bioprinter",
+            "position": "-960px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "biomass",
+            "position": "-1024px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "biofilamentBlueprint",
+            "position": "-1088px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "biofilament",
+            "position": "-1152px -1088px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "batteryBlueprint",
+            "position": "-0px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "battery",
+            "position": "-64px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "basicFuelBlueprint",
+            "position": "-128px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "basicFuel",
+            "position": "-192px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "basicElectronics",
+            "position": "-256px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "basicBuildingMaterial",
+            "position": "-320px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "basePlatform",
+            "position": "-384px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "baseCore",
+            "position": "-448px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "assembler",
+            "position": "-512px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "armory",
+            "position": "-576px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "arcReactor",
+            "position": "-640px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "aquaStimShards",
+            "position": "-704px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "aquagel",
+            "position": "-768px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "aquaFluid",
+            "position": "-832px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "aquachew",
+            "position": "-896px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "aquaBlockCapsules",
+            "position": "-960px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "aquabar",
+            "position": "-1024px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "anti-RadiationCoversBlueprint",
+            "position": "-1088px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "anti-RadiationCovers",
+            "position": "-1152px -1152px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "antimatterGenerator",
+            "position": "-0px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "antidoteShards",
+            "position": "-64px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "antidoteGel",
+            "position": "-128px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "antidoteFluid",
+            "position": "-192px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "antena",
+            "position": "-256px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "animalsDrop_A",
+            "position": "-320px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "analyzer",
+            "position": "-384px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "algaeTank",
+            "position": "-448px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "airlockBlueprint",
+            "position": "-512px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "airlock",
+            "position": "-576px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "aerogelBlueprint",
+            "position": "-640px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "aerogel",
+            "position": "-704px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "crystalBuildingMaterial",
+            "position": "-768px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "sulfurExtractor",
+            "position": "-832px -1216px",
+            "color": "#ffffff"
+        },
+        {
+            "id": "accumulator",
+            "position": "-896px -1216px",
+            "color": "#ffffff"
+        }
+    ],
+    "items": [
+        {
+            "category": "ores",
+            "id": "titaniumOre",
+            "name": "Titanium Ore",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "ores",
+            "id": "wolframOre",
+            "name": "Wolfram Ore",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "ores",
+            "id": "calciumOre",
+            "name": "Calcium Ore",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "ores",
+            "id": "heliumOre",
+            "name": "Helium-3",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "ores",
+            "id": "sulfurOre",
+            "name": "Sulfur ",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "itemPrinter",
+            "id": "basicBuildingMaterial",
+            "name": "Basic Building Material",
+            "row": 0,
+            "stack": 1000
+        },
+        {
+            "category": "itemPrinter",
+            "id": "intermediateBuildingMaterial",
+            "name": "Intermediate Building Material",
+            "row": 0,
+            "stack": 1000
+        },
+        {
+            "category": "itemPrinter",
+            "id": "crystalBuildingMaterial",
+            "name": "Crystal Building Material",
+            "row": 0,
+            "stack": 1000
+        },
+        {
+            "category": "itemPrinter",
+            "id": "pistolAmmo",
+            "name": "Pistol Ammo",
+            "row": 0,
+            "stack": 300
+        },
+        {
+            "category": "itemPrinter",
+            "id": "standardAmmo",
+            "name": "Standard Ammo",
+            "row": 0,
+            "stack": 300
+        },
+        {
+            "category": "itemPrinter",
+            "id": "heavyAmmo",
+            "name": "Heavy Ammo",
+            "row": 0,
+            "stack": 300
+        },
+        {
+            "category": "itemPrinter",
+            "id": "shotgunAmmo",
+            "name": "Shotgun Ammo",
+            "row": 0,
+            "stack": 300
+        },
+        {
+            "category": "itemPrinter",
+            "id": "powerCell",
+            "name": "Power Cell",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "smelter",
+            "id": "titaniumBar",
+            "name": "Titanium Bar",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "smelter",
+            "id": "wolframBar",
+            "name": "Wolfram Bar",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "smelter",
+            "id": "calciumBlock",
+            "name": "Calcium Block",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "titaniumRod",
+            "name": "Titanium Rod",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "titaniumSheet",
+            "name": "Titanium Sheet",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "wolframWire",
+            "name": "Wolfram Wire",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "calciteSheets",
+            "name": "Calcite Sheets",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "titaniumBeam",
+            "name": "Titanium Beam",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "wolframPlate",
+            "name": "Wolfram plate",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "rotor",
+            "name": "Rotor",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "tube",
+            "name": "Tube",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "stabilizer",
+            "icon": "gyroscope",
+            "name": "Stabilizer",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "stator",
+            "name": "Stator",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "fabricator",
+            "id": "applicator",
+            "name": "Applicator",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "wolframPowder",
+            "name": "Wolfram Powder",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "calciumPowder",
+            "name": "Calcium Powder",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "ceramics",
+            "name": "Ceramics",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "titaniumHousing",
+            "name": "Titanium Housing",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "glass",
+            "name": "Glass",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "inductor",
+            "name": "Inductor",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "heatResistantSheet",
+            "name": "Heat Reistant Sheet",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "syntheticSilicon",
+            "name": "Synthetic Silicon",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "electronics",
+            "name": "Electronics",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "chemicals",
+            "name": "Chemicals",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "hardeningAgent",
+            "name": "Hardening Agent",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "furnace",
+            "id": "supermagnet",
+            "name": "Supermagnet",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "megaPress",
+            "id": "intermediateBuildingMaterial",
+            "name": "Intermediate Building Material",
+            "row": 0,
+            "stack": 1000
+        },
+        {
+            "category": "megaPress",
+            "id": "standardAmmo",
+            "name": "Standard Ammo",
+            "row": 0,
+            "stack": 300
+        },
+        {
+            "category": "megaPress",
+            "id": "shotgunAmmo",
+            "name": "Shotgun Ammo",
+            "row": 0,
+            "stack": 300
+        },
+        {
+            "category": "megaPress",
+            "id": "heavyAmmo",
+            "name": "Heavy Ammo",
+            "row": 0,
+            "stack": 300
+        },
+        {
+            "category": "megaPress",
+            "id": "impeller",
+            "name": "Impeller",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "megaPress",
+            "id": "nozzle",
+            "name": "Nozzle",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "megaPress",
+            "id": "battery",
+            "name": "Battery",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "megaPress",
+            "id": "turbine",
+            "name": "Turbine",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "megaPress",
+            "id": "valve",
+            "name": "Valve",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "megaPress",
+            "id": "electromagneticCoil",
+            "name": "Electromagnetic Coil",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "megaPress",
+            "id": "pump",
+            "name": "Pump",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "refinery",
+            "id": "sulfuricAcid",
+            "name": "Sulfuric Acid",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "refinery",
+            "id": "pressurizedHelium",
+            "name": "Pressurized Helium",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "compounder",
+            "id": "syntheticResin",
+            "name": "Synthetic Resin",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "compounder",
+            "id": "liquidHelium",
+            "name": "Liquid Helium",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "compounder",
+            "id": "lens",
+            "name": "Lens",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "compounder",
+            "id": "nanofibre",
+            "name": "Nanofibre",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "compounder",
+            "id": "ionInjector",
+            "name": "Ion Injector",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "compounder",
+            "id": "superconductor",
+            "name": "Superconductor",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "assembler",
+            "id": "accumulator",
+            "name": "Accumulator",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "assembler",
+            "id": "generator",
+            "name": "Genereator",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "assembler",
+            "id": "electromagnet",
+            "name": "Electromagnet",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "assembler",
+            "id": "pressureTank",
+            "name": "Pressure Tank",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "assembler",
+            "id": "resonator",
+            "name": "Resonator",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "assembler",
+            "id": "condenser",
+            "name": "Condenser",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "assembler",
+            "id": "laserEmitter",
+            "name": "Laser Emitter",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "assembler",
+            "id": "scanner",
+            "name": "Scanner",
+            "row": 0,
+            "stack": 100
+        },
+        {
+            "category": "buildings",
+            "id": "itemPrinter",
+            "name": "Item Printer",
+            "row": 0,
+            "stack": 1,
+            "machine": {
+                "type": "electric",
+                "usage": 5
+            }
+        },
+        {
+            "category": "other",
+            "id": "oreExcavator",
+            "name": "Ore Excavator",
+            "row": 0,
+            "machine": {
+                "speed": 1,
+                "type": "electric",
+                "usage": 5,
+                "modules": 1,
+                "pollution": 3,
+                "size": [
+                    4,
+                    8
+                ]
+            },
+            "entityType": "mining-drill"
+        },
+        {
+            "category": "other",
+            "id": "heliumExtractor",
+            "name": "Helium-3 Extractor",
+            "row": 0,
+            "machine": {
+                "speed": 2,
+                "type": "electric",
+                "usage": 15,
+                "modules": 1,
+                "pollution": 60,
+                "size": [
+                    6,
+                    6
+                ]
+            },
+            "entityType": "mining-drill"
+        },
+        {
+            "category": "other",
+            "id": "sulfurExtractor",
+            "name": "Sulfur Extractor",
+            "row": 0,
+            "machine": {
+                "speed": 1,
+                "type": "electric",
+                "usage": 40,
+                "modules": 1,
+                "pollution": 60,
+                "size": [
+                    5,
+                    5
+                ]
+            },
+            "entityType": "mining-drill"
+        },
+        {
+            "category": "buildings",
+            "id": "defenseTurret",
+            "name": "Defense Turret",
+            "row": 0,
+            "stack": 1,
+            "machine": {
+                "type": "electric",
+                "usage": 20,
+                "pollution": 20,
+                "size": [
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "defenseTower",
+            "name": "Defense Tower",
+            "row": 0,
+            "stack": 1,
+            "machine": {
+                "type": "electric",
+                "usage": 50,
+                "pollution": 30,
+                "size": [
+                    3,
+                    3
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "solarGenerator-1",
+            "name": "Solar Generator v.1",
+            "row": 0,
+            "stack": 1,
+            "machine": {
+                "type": "electric",
+                "usage": -10,
+                "pollution": 5,
+                "size": [
+                    2,
+                    2
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "solarGenerator-2",
+            "name": "Solar Generator v.2",
+            "row": 0,
+            "stack": 1,
+            "machine": {
+                "type": "electric",
+                "usage": -1000,
+                "pollution": 250,
+                "size": [
+                    3,
+                    3
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "windTurbine-1",
+            "name": "Wind Turbine v.1",
+            "row": 0,
+            "stack": 1,
+            "machine": {
+                "type": "electric",
+                "usage": -200,
+                "pollution": 20,
+                "size": [
+                    4,
+                    4
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "smelter",
+            "name": "Smelter",
+            "row": 0,
+            "machine": {
+                "speed": 1,
+                "type": "electric",
+                "usage": 5,
+                "pollution": 3,
+                "size": [
+                    3,
+                    4
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "refinery",
+            "name": "Refinery",
+            "row": 0,
+            "stack": 1,
+            "machine": {
+                "type": "electric",
+                "usage": 40,
+                "pollution": 60,
+                "size": [
+                    6,
+                    6
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "megaPress",
+            "name": "Mega Press",
+            "row": 1,
+            "machine": {
+                "speed": 1,
+                "type": "electric",
+                "usage": 30,
+                "pollution": 15,
+                "size": [
+                    4,
+                    5
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "furnace",
+            "name": "Furnace",
+            "row": 1,
+            "machine": {
+                "speed": 1,
+                "type": "electric",
+                "usage": 20,
+                "pollution": 8,
+                "size": [
+                    3,
+                    4
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "fabricator",
+            "name": "Fabricator",
+            "row": 1,
+            "machine": {
+                "speed": 1,
+                "type": "electric",
+                "usage": 10,
+                "pollution": 5,
+                "size": [
+                    3,
+                    3
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "compounder",
+            "name": "Compounder",
+            "row": 1,
+            "machine": {
+                "speed": 1,
+                "type": "electric",
+                "usage": 60,
+                "pollution": 150,
+                "size": [
+                    3,
+                    3
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "assembler",
+            "name": "Assembler",
+            "row": 1,
+            "machine": {
+                "speed": 1,
+                "type": "electric",
+                "usage": 60,
+                "pollution": 150,
+                "size": [
+                    3,
+                    6
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "baseCoreAmplifier",
+            "name": "Base Core Amplifier v.1",
+            "icon": "coolerPassive",
+            "row": 1,
+            "machine": {
+                "speed": 1,
+                "pollution": -20,
+                "size": [
+                    2,
+                    2
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "baseCoreAmplifier-2",
+            "name": "Base Core Amplifier v.2",
+            "icon": "coolerActive",
+            "row": 1,
+            "machine": {
+                "speed": 1,
+                "pollution": -250,
+                "size": [
+                    4,
+                    4
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "orbitalCargoLauncher",
+            "name": "Orbital Cargo Launcher",
+            "row": 2,
+            "machine": {
+                "speed": 0.166666667,
+                "type": "electric",
+                "usage": 10,
+                "pollution": 5,
+                "size": [
+                    2,
+                    2
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "cargoDispatcher",
+            "name": "Cargo Dispatcher",
+            "row": 2,
+            "machine": {
+                "type": "electric",
+                "usage": 40,
+                "pollution": 40,
+                "size": [
+                    4,
+                    4
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "cargoReceiver",
+            "name": "Cargo Receiver",
+            "row": 2,
+            "machine": {
+                "type": "electric",
+                "usage": 40,
+                "pollution": 40,
+                "size": [
+                    4,
+                    4
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "teleporter",
+            "name": "Teleporter",
+            "row": 2,
+            "machine": {
+                "type": "electric",
+                "usage": 80,
+                "size": [
+                    5,
+                    6
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "storageDepot-1",
+            "name": "Storage Depot v.1",
+            "row": 0,
+            "machine": {
+                "type": "electric",
+                "usage": 5,
+                "pollution": 5,
+                "size": [
+                    2,
+                    2
+                ]
+            }
+        },
+        {
+            "category": "buildings",
+            "id": "storageDepot-2",
+            "name": "Storage Depot v.2",
+            "row": 2,
+            "machine": {
+                "type": "electric",
+                "usage": 5,
+                "pollution": 40,
+                "size": [
+                    3,
+                    3
+                ]
+            }
+        },
+        {
+            "category": "other",
+            "id": "droneRailT1",
+            "name": "Rail MK 1",
+            "row": 0,
+            "belt": {
+                "speed": 2
+            }
+        },
+        {
+            "category": "other",
+            "id": "droneRailT2",
+            "name": "Rail MK 2",
+            "row": 0,
+            "belt": {
+                "speed": 4
+            }
+        },
+        {
+            "category": "other",
+            "id": "droneRailT3",
+            "name": "Rail MK 3",
+            "row": 0,
+            "belt": {
+                "speed": 8
+            }
+        },
+        {
+            "category": "other",
+            "id": "purity-0",
+            "icon": "lemSurvival_L1",
+            "name": "Impure",
+            "row": 0,
+            "module": {
+                "speed": -0.5,
+                "limitation": "mining"
+            }
+        },
+        {
+            "category": "other",
+            "id": "purity-1",
+            "icon": "lemMovement_L2",
+            "name": "Normal",
+            "row": 0,
+            "module": {
+                "speed": 0,
+                "limitation": "mining"
+            }
+        },
+        {
+            "category": "other",
+            "id": "purity-2",
+            "icon": "lemCombat_L3",
+            "name": "Pure",
+            "row": 0,
+            "module": {
+                "speed": 1,
+                "limitation": "mining"
+            }
+        },
+        {
+            "category": "other",
+            "id": "buildgun",
+            "icon": "scanner",
+            "name": "Buildgun",
+            "row": 0,
+            "machine": {
+                "speed": 1
+            }
+        }
+    ],
+    "recipes": [
+        {
+            "category": "ores",
+            "id": "titaniumOre",
+            "name": "Titanium Ore",
+            "time": 2,
+            "in": {},
+            "out": {
+                "titaniumOre": 4
+            },
+            "producers": [
+                "oreExcavator"
+            ],
+            "flags": [
+                "mining"
+            ],
+            "row": 0
+        },
+        {
+            "category": "ores",
+            "id": "wolframOre",
+            "name": "Wolfram Ore",
+            "time": 2,
+            "in": {},
+            "out": {
+                "wolframOre": 4
+            },
+            "producers": [
+                "oreExcavator"
+            ],
+            "flags": [
+                "mining"
+            ],
+            "row": 0
+        },
+        {
+            "category": "ores",
+            "id": "calciumOre",
+            "name": "Calcium Ore",
+            "time": 2,
+            "in": {},
+            "out": {
+                "calciumOre": 4
+            },
+            "producers": [
+                "oreExcavator"
+            ],
+            "flags": [
+                "mining"
+            ],
+            "row": 0
+        },
+        {
+            "category": "ores",
+            "id": "heliumOre",
+            "name": "Helium-3",
+            "time": 2,
+            "in": {},
+            "out": {
+                "heliumOre": 4
+            },
+            "producers": [
+                "heliumExtractor"
+            ],
+            "flags": [
+                "mining"
+            ],
+            "row": 0
+        },
+        {
+            "category": "ores",
+            "id": "sulfurOre",
+            "name": "Sulfur Ore",
+            "time": 2,
+            "in": {},
+            "out": {
+                "sulfurOre": 4
+            },
+            "producers": [
+                "sulfurExtractor"
+            ],
+            "flags": [
+                "mining"
+            ],
+            "row": 0
+        },
+        {
+            "category": "smelter",
+            "id": "titaniumBar",
+            "name": "Titanium Bar",
+            "time": 2,
+            "in": {
+                "titaniumOre": 2
+            },
+            "out": {
+                "titaniumBar": 2
+            },
+            "producers": [
+                "smelter"
+            ],
+            "row": 0
+        },
+        {
+            "category": "smelter",
+            "id": "wolframBar",
+            "name": "Wolfram Bar",
+            "time": 2,
+            "in": {
+                "wolframOre": 2
+            },
+            "out": {
+                "wolframBar": 2
+            },
+            "producers": [
+                "smelter"
+            ],
+            "row": 0
+        },
+        {
+            "category": "smelter",
+            "id": "calciumBlock",
+            "name": "Calcium Block",
+            "time": 2,
+            "in": {
+                "calciumOre": 2
+            },
+            "out": {
+                "calciumBlock": 2
+            },
+            "producers": [
+                "smelter"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "basicBuildingMaterial",
+            "name": "Basic Building Material",
+            "time": 2,
+            "in": {
+                "wolframOre": 1,
+                "titaniumOre": 1
+            },
+            "out": {
+                "basicBuildingMaterial": 10
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "pistolAmmo",
+            "name": "Pistol Ammo",
+            "time": 2,
+            "in": {
+                "basicBuildingMaterial": 14
+            },
+            "out": {
+                "pistolAmmo": 25
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "titaniumRod",
+            "name": "Titanium Rod",
+            "time": 2,
+            "in": {
+                "titaniumBar": 1
+            },
+            "out": {
+                "titaniumRod": 1
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "wolframWire",
+            "name": "Wolfram Wire",
+            "time": 4,
+            "in": {
+                "wolframBar": 1
+            },
+            "out": {
+                "wolframWire": 2
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "calciteSheets",
+            "name": "Calcite Sheets",
+            "time": 2,
+            "in": {
+                "calciumBlock": 1
+            },
+            "out": {
+                "calciteSheets": 2
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "titaniumBeam",
+            "name": "Titanium Beam",
+            "time": 3,
+            "in": {
+                "titaniumBar": 1
+            },
+            "out": {
+                "titaniumBeam": 1
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "titaniumSheet",
+            "name": "Titanium Sheet",
+            "time": 2,
+            "in": {
+                "titaniumBar": 1
+            },
+            "out": {
+                "titaniumSheet": 2
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "wolframPlate",
+            "name": "Wolfram Sheet",
+            "time": 1,
+            "in": {
+                "wolframBar": 1
+            },
+            "out": {
+                "wolframPlate": 1
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "rotor",
+            "name": "Rotor",
+            "time": 6,
+            "in": {
+                "titaniumRod": 2,
+                "wolframWire": 2
+            },
+            "out": {
+                "rotor": 1
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "tube",
+            "name": "Tube",
+            "time": 2,
+            "in": {
+                "titaniumRod": 1,
+                "titaniumSheet": 1
+            },
+            "out": {
+                "tube": 2
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "stabilizer",
+            "icon": "gyroscope",
+            "name": "Stabilizer",
+            "time": 6,
+            "in": {
+                "rotor": 1,
+                "titaniumRod": 2
+            },
+            "out": {
+                "stabilizer": 1
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "stator",
+            "name": "Stator",
+            "time": 3,
+            "in": {
+                "titaniumHousing": 2,
+                "wolframWire": 1
+            },
+            "out": {
+                "stator": 1
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "fabricator",
+            "id": "applicator",
+            "name": "Applicator",
+            "time": 4,
+            "in": {
+                "tube": 8,
+                "glass": 2
+            },
+            "out": {
+                "applicator": 1
+            },
+            "producers": [
+                "fabricator"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "wolframPowder",
+            "name": "Wolfram Powder",
+            "time": 2,
+            "in": {
+                "wolframBar": 1
+            },
+            "out": {
+                "wolframPowder": 3
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "calciumPowder",
+            "name": "Calcium Powder",
+            "time": 3,
+            "in": {
+                "calciumBlock": 1
+            },
+            "out": {
+                "calciumPowder": 3
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "ceramics",
+            "name": "Ceramics",
+            "time": 2,
+            "in": {
+                "calciteSheets": 1,
+                "wolframPowder": 1
+            },
+            "out": {
+                "ceramics": 2
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "titaniumHousing",
+            "name": "Titanium Housing",
+            "time": 2,
+            "in": {
+                "titaniumBeam": 1,
+                "titaniumSheet": 2
+            },
+            "out": {
+                "titaniumHousing": 1
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "glass",
+            "name": "Glass",
+            "time": 3,
+            "in": {
+                "heliumOre": 1,
+                "calciumPowder": 2
+            },
+            "out": {
+                "glass": 1
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "inductor",
+            "name": "Inductor",
+            "time": 3,
+            "in": {
+                "tube": 2,
+                "wolframWire": 1,
+                "ceramics": 2
+            },
+            "out": {
+                "inductor": 1
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "heatResistantSheet",
+            "name": "Heat Resistant Sheet",
+            "time": 4,
+            "in": {
+                "wolframPlate": 1,
+                "titaniumSheet": 2,
+                "glass": 1
+            },
+            "out": {
+                "heatResistantSheet": 1
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "syntheticSilicon",
+            "name": "Synthetic Silicon",
+            "time": 2,
+            "in": {
+                "calciumPowder": 2,
+                "heliumOre": 1,
+                "ceramics": 2
+            },
+            "out": {
+                "syntheticSilicon": 2
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "electronics",
+            "name": "Electronics",
+            "time": 5,
+            "in": {
+                "syntheticSilicon": 2,
+                "inductor": 1,
+                "stator": 1
+            },
+            "out": {
+                "electronics": 1
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "chemicals",
+            "name": "Chemicals",
+            "time": 2,
+            "in": {
+                "syntheticSilicon": 1,
+                "wolframPowder": 3,
+                "heliumOre": 1
+            },
+            "out": {
+                "chemicals": 2
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "hardeningAgent",
+            "name": "Hardening Agent",
+            "time": 4,
+            "in": {
+                "sulfuricAcid": 5,
+                "syntheticSilicon": 1,
+                "applicator": 1
+            },
+            "out": {
+                "hardeningAgent": 2
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "furnace",
+            "id": "supermagnet",
+            "name": "Super Magnet",
+            "time": 3,
+            "in": {
+                "sulfuricAcid": 5,
+                "wolframPlate": 5,
+                "chemicals": 2
+            },
+            "out": {
+                "supermagnet": 1
+            },
+            "producers": [
+                "furnace"
+            ],
+            "row": 0
+        },
+        {
+            "category": "refinery",
+            "id": "sulfuricAcid",
+            "name": "Sulfuric Acid",
+            "time": 0.5,
+            "in": {
+                "sulfurOre": 2,
+                "chemicals": 1
+            },
+            "out": {
+                "sulfuricAcid": 1
+            },
+            "producers": [
+                "refinery"
+            ],
+            "row": 0
+        },
+        {
+            "category": "refinery",
+            "id": "pressurizedHelium",
+            "name": "Pressurized Helium",
+            "time": 2,
+            "in": {
+                "heliumOre": 1,
+                "sulfurOre": 1
+            },
+            "out": {
+                "pressurizedHelium": 1
+            },
+            "producers": [
+                "refinery"
+            ],
+            "row": 0
+        },
+        {
+            "category": "megaPress",
+            "id": "intermediateBuildingMaterial",
+            "name": "Intermediate Building Material",
+            "time": 6,
+            "in": {
+                "basicBuildingMaterial": 40,
+                "inductor": 2,
+                "glass": 2,
+                "titaniumHousing": 2
+            },
+            "out": {
+                "intermediateBuildingMaterial": 25
+            },
+            "producers": [
+                "megaPress",
+                "itemPrinter"
+            ],
+            "row": 0
+        },
+        {
+            "category": "megaPress",
+            "id": "standardAmmo",
+            "name": "Standard Ammo",
+            "time": 6,
+            "in": {
+                "basicBuildingMaterial": 18,
+                "wolframPowder": 4
+            },
+            "out": {
+                "standardAmmo": 20
+            },
+            "producers": [
+                "megaPress",
+                "itemPrinter"
+            ],
+            "row": 0
+        },
+        {
+            "category": "megaPress",
+            "id": "shotgunAmmo",
+            "name": "Shotgun Ammo",
+            "time": 6,
+            "in": {
+                "basicBuildingMaterial": 20,
+                "calciumPowder": 6
+            },
+            "out": {
+                "shotgunAmmo": 15
+            },
+            "producers": [
+                "megaPress",
+                "itemPrinter"
+            ],
+            "row": 0
+        },
+        {
+            "category": "megaPress",
+            "id": "heavyAmmo",
+            "name": "Heavy Ammo",
+            "time": 6,
+            "in": {
+                "basicBuildingMaterial": 24,
+                "titaniumRod": 6
+            },
+            "out": {
+                "heavyAmmo": 15
+            },
+            "producers": [
+                "megaPress",
+                "itemPrinter"
+            ],
+            "row": 0
+        },
+        {
+            "category": "megaPress",
+            "id": "impeller",
+            "name": "Impeller",
+            "time": 4,
+            "in": {
+                "titaniumRod": 2,
+                "heatResistantSheet": 2,
+                "wolframPlate": 1,
+                "stabilizer": 1
+            },
+            "out": {
+                "impeller": 1
+            },
+            "producers": [
+                "megaPress"
+            ],
+            "row": 1
+        },
+        {
+            "category": "megaPress",
+            "id": "nozzle",
+            "name": "Nozzle",
+            "time": 5,
+            "in": {
+                "heatResistantSheet": 2,
+                "heliumOre": 1,
+                "stabilizer": 2
+            },
+            "out": {
+                "nozzle": 1
+            },
+            "producers": [
+                "megaPress"
+            ],
+            "row": 1
+        },
+        {
+            "category": "megaPress",
+            "id": "battery",
+            "name": "Battery",
+            "time": 4,
+            "in": {
+                "inductor": 2,
+                "electronics": 2,
+                "sulfuricAcid": 1
+            },
+            "out": {
+                "battery": 1
+            },
+            "producers": [
+                "megaPress"
+            ],
+            "row": 1
+        },
+        {
+            "category": "megaPress",
+            "id": "turbine",
+            "name": "Turbine",
+            "time": 6,
+            "in": {
+                "impeller": 1,
+                "stator": 1,
+                "rotor": 2,
+                "sulfuricAcid": 2
+            },
+            "out": {
+                "turbine": 1
+            },
+            "producers": [
+                "megaPress"
+            ],
+            "row": 1
+        },
+        {
+            "category": "megaPress",
+            "id": "valve",
+            "name": "Valve",
+            "time": 10,
+            "in": {
+                "titaniumHousing": 1,
+                "titaniumBeam": 3,
+                "titaniumRod": 2,
+                "nozzle": 1
+            },
+            "out": {
+                "valve": 1
+            },
+            "producers": [
+                "megaPress"
+            ],
+            "row": 1
+        },
+        {
+            "category": "megaPress",
+            "id": "electromagneticCoil",
+            "name": "Electromagnetic Coil",
+            "time": 4,
+            "in": {
+                "inductor": 1,
+                "pressurizedHelium": 1,
+                "wolframPlate": 6,
+                "supermagnet": 1
+            },
+            "out": {
+                "electromagneticCoil": 1
+            },
+            "producers": [
+                "megaPress"
+            ],
+            "row": 1
+        },
+        {
+            "category": "megaPress",
+            "id": "pump",
+            "name": "Pump",
+            "time": 10,
+            "in": {
+                "valve": 1,
+                "turbine": 1,
+                "impeller": 1,
+                "sulfuricAcid": 3
+            },
+            "out": {
+                "pump": 1
+            },
+            "producers": [
+                "megaPress"
+            ],
+            "row": 1
+        },
+        {
+            "category": "compounder",
+            "id": "syntheticResin",
+            "name": "Synthetic Resin",
+            "time": 3,
+            "in": {
+                "hardeningAgent": 2,
+                "sulfuricAcid": 4,
+                "calciteSheets": 10
+            },
+            "out": {
+                "syntheticResin": 1
+            },
+            "producers": [
+                "compounder"
+            ],
+            "row": 0
+        },
+        {
+            "category": "compounder",
+            "id": "liquidHelium",
+            "name": "Liquid Helium",
+            "time": 3,
+            "in": {
+                "pressurizedHelium": 1,
+                "hardeningAgent": 1
+            },
+            "out": {
+                "liquidHelium": 1
+            },
+            "producers": [
+                "compounder"
+            ],
+            "row": 0
+        },
+        {
+            "category": "compounder",
+            "id": "lens",
+            "name": "Lens",
+            "time": 12,
+            "in": {
+                "glass": 10,
+                "hardeningAgent": 8,
+                "syntheticResin": 8
+            },
+            "out": {
+                "lens": 1
+            },
+            "producers": [
+                "compounder"
+            ],
+            "row": 0
+        },
+        {
+            "category": "compounder",
+            "id": "nanofibre",
+            "name": "Nanofibre",
+            "time": 5,
+            "in": {
+                "tube": 20,
+                "liquidHelium": 5
+            },
+            "out": {
+                "nanofibre": 1
+            },
+            "producers": [
+                "compounder"
+            ],
+            "row": 0
+        },
+        {
+            "category": "compounder",
+            "id": "ionInjector",
+            "name": "Ion Injector",
+            "time": 12,
+            "in": {
+                "applicator": 10,
+                "electromagnet": 4,
+                "pressureTank": 2
+            },
+            "out": {
+                "ionInjector": 1
+            },
+            "producers": [
+                "compounder"
+            ],
+            "row": 0
+        },
+        {
+            "category": "compounder",
+            "id": "superconductor",
+            "name": "Superconductor",
+            "time": 5,
+            "in": {
+                "ceramics": 7,
+                "electromagnet": 2,
+                "supermagnet": 8
+            },
+            "out": {
+                "superconductor": 1
+            },
+            "producers": [
+                "compounder"
+            ],
+            "row": 0
+        },
+        {
+            "category": "assembler",
+            "id": "accumulator",
+            "name": "Accumulator",
+            "time": 6,
+            "in": {
+                "electronics": 2,
+                "stator": 1,
+                "battery": 2
+            },
+            "out": {
+                "accumulator": 1
+            },
+            "producers": [
+                "assembler"
+            ],
+            "row": 0
+        },
+        {
+            "category": "assembler",
+            "id": "generator",
+            "name": "Generator",
+            "time": 10,
+            "in": {
+                "turbine": 1,
+                "battery": 1,
+                "nozzle": 1
+            },
+            "out": {
+                "generator": 1
+            },
+            "producers": [
+                "assembler"
+            ],
+            "row": 0
+        },
+        {
+            "category": "assembler",
+            "id": "electromagnet",
+            "name": "Electromagnet",
+            "time": 5,
+            "in": {
+                "electromagneticCoil": 3,
+                "syntheticResin": 3,
+                "accumulator": 2
+            },
+            "out": {
+                "electromagnet": 1
+            },
+            "producers": [
+                "assembler"
+            ],
+            "row": 0
+        },
+        {
+            "category": "assembler",
+            "id": "pressureTank",
+            "name": "Pressure Tank",
+            "time": 12,
+            "in": {
+                "heatResistantSheet": 5,
+                "titaniumHousing": 3,
+                "pump": 3,
+                "valve": 2
+            },
+            "out": {
+                "pressureTank": 1
+            },
+            "producers": [
+                "assembler"
+            ],
+            "row": 0
+        },
+        {
+            "category": "assembler",
+            "id": "resonator",
+            "name": "Resonator",
+            "time": 12,
+            "in": {
+                "accumulator": 1,
+                "generator": 2,
+                "liquidHelium": 2
+            },
+            "out": {
+                "resonator": 1
+            },
+            "producers": [
+                "assembler"
+            ],
+            "row": 0
+        },
+        {
+            "category": "assembler",
+            "id": "condenser",
+            "name": "Condenser",
+            "time": 15,
+            "in": {
+                "resonator": 1,
+                "syntheticResin": 3,
+                "nanofibre": 8,
+                "pump": 3
+            },
+            "out": {
+                "condenser": 1
+            },
+            "producers": [
+                "assembler"
+            ],
+            "row": 0
+        },
+        {
+            "category": "assembler",
+            "id": "laserEmitter",
+            "name": "Laser Emitter",
+            "time": 6,
+            "in": {
+                "lens": 2,
+                "resonator": 1,
+                "electromagneticCoil": 6
+            },
+            "out": {
+                "laserEmitter": 1
+            },
+            "producers": [
+                "assembler"
+            ],
+            "row": 0
+        },
+        {
+            "category": "assembler",
+            "id": "scanner",
+            "name": "Scanner",
+            "time": 10,
+            "in": {
+                "lens": 2,
+                "generator": 2,
+                "stabilizer": 12
+            },
+            "out": {
+                "scanner": 1
+            },
+            "producers": [
+                "assembler"
+            ],
+            "row": 0
+        },
+        {
+            "category": "buildings",
+            "id": "smelter",
+            "name": "Smelter",
+            "time": 1,
+            "in": {
+                "basicBuildingMaterial": 100
+            },
+            "out": {
+                "smelter": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 1
+        },
+        {
+            "category": "buildings",
+            "id": "oreExcavator",
+            "name": "Ore Excavator",
+            "time": 1,
+            "in": {
+                "basicBuildingMaterial": 80
+            },
+            "out": {
+                "oreExcavator": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 0
+        },
+        {
+            "category": "buildings",
+            "id": "heliumExtractor",
+            "name": "Helium-3 Extractor",
+            "time": 1,
+            "in": {
+                "basicBuildingMaterial": 100
+            },
+            "out": {
+                "heliumExtractor": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 0
+        },
+        {
+            "category": "buildings",
+            "id": "sulfurExtractor",
+            "name": "Sulfur Extractor",
+            "time": 1,
+            "in": {
+                "intermediateBuildingMaterial": 120
+            },
+            "out": {
+                "sulfurExtractor": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 0
+        },
+        {
+            "category": "buildings",
+            "id": "itemPrinter",
+            "name": "Item Printer",
+            "time": 1,
+            "in": {
+                "basicBuildingMaterial": 20
+            },
+            "out": {
+                "itemPrinter": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 0
+        },
+        {
+            "category": "buildings",
+            "id": "fabricator",
+            "name": "Fabricator",
+            "time": 1,
+            "in": {
+                "basicBuildingMaterial": 140
+            },
+            "out": {
+                "fabricator": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 1
+        },
+        {
+            "category": "buildings",
+            "id": "furnace",
+            "name": "Furnace",
+            "time": 1,
+            "in": {
+                "basicBuildingMaterial": 200
+            },
+            "out": {
+                "furnace": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 1
+        },
+        {
+            "category": "buildings",
+            "id": "megaPress",
+            "name": "Mega Press",
+            "time": 1,
+            "in": {
+                "intermediateBuildingMaterial": 80
+            },
+            "out": {
+                "megaPress": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 2
+        },
+        {
+            "category": "buildings",
+            "id": "compounder",
+            "name": "Compounder",
+            "time": 1,
+            "in": {
+                "intermediateBuildingMaterial": 180
+            },
+            "out": {
+                "compounder": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 2
+        },
+        {
+            "category": "buildings",
+            "id": "assembler",
+            "name": "Assembler",
+            "time": 1,
+            "in": {
+                "intermediateBuildingMaterial": 200
+            },
+            "out": {
+                "assembler": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 2
+        },
+        {
+            "category": "buildings",
+            "id": "baseCoreAmplifier1",
+            "name": "Base Core Amplifier v.1",
+            "time": 1,
+            "in": {
+                "intermediateBuildingMaterial": 140
+            },
+            "out": {
+                "baseCoreAmplifier": 1
+            },
+            "producers": [
+                "buildgun"
+            ],
+            "row": 3
+        }
+    ],
+    "limitations": {},
+    "defaults": {
+        "minBelt": "droneRailT1",
+        "maxBelt": "droneRailT3",
+        "moduleRank": [
+            "purity-2"
+        ]
+    }
+}

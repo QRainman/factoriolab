@@ -153,6 +153,7 @@ export const data: AppData = {
       game: Game.OutworldStation,
       flags: 'fdy',
     },
+    { id: 'sr', name: 'StarRupture', game: Game.StarRupture, flags: 'sr' },
   ],
   modHashV0: [
     '1.1',
@@ -231,5 +232,6 @@ export const data: AppData = {
     'fdy',
     'ows',
     'spa',
+    'sr',
   ],
 };
